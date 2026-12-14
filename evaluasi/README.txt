@@ -1,9 +1,7 @@
 EVALUASI CHATBOT (GPT-OSS-120B via Groq)
-=========================================
 
 Isi paket:
-- laporan-evaluasi-chatbot.docx / .pdf : laporan 3 poin (perhitungan manual,
-  akurasi dan validasi, implementasi model)
+- laporan-evaluasi-chatbot.docx / .pdf : laporan 3 poin (perhitungan manual, akurasi dan validasi, implementasi model)
 - soal-uji-30.csv                      : 30 soal uji beserta kunci jawaban
 - validasi.py                          : script validasi perhitungan (Python bawaan)
 
