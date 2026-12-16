@@ -1,27 +1,28 @@
-EVALUASI CHATBOT (GPT-OSS-120B via Groq)
+evaluasi chatbot (gpt-oss-120b via groq)
 
-Isi paket:
+isi folder:
 - laporan-evaluasi-chatbot.docx / .pdf : laporan evaluasi
-- soal-uji-30.csv                      : 30 soal uji, kunci jawaban, jawaban chatbot, nilai benar
-- uji_otomatis.py                      : menanyakan 30 soal ke chatbot dan menyimpan jawabannya
-- validasi.py                          : menghitung akurasi dan kemiripan jawaban dari CSV
+- soal-uji-50.csv : 50 soal uji, kunci jawaban, jawaban chatbot, nilai benar
+- uji_otomatis.py : menanyakan 50 soal ke chatbot dan menyimpan jawabannya
+- validasi.py : menghitung akurasi dan kemiripan jawaban dari csv
+- hasil-evaluasi-50.csv : hasil hitungan per soal, dibuat setelah validasi.py dijalankan
 
-Cara pakai:
-1. Jalankan: python evaluasi/uji_otomatis.py
-   Soal yang sudah ada jawabannya dilewati. Pakai --ulang untuk menanyakan
-   ulang semua soal; CSV lama dicadangkan dulu dan kolom benar dikosongkan
+cara pakai:
+1. jalankan: python evaluasi/uji_otomatis.py
+   soal yang sudah ada jawabannya dilewati. pakai --ulang untuk menanyakan
+   ulang semua soal, csv lama dicadangkan dulu dan kolom benar dikosongkan
    untuk jawaban baru.
-2. Nilai jawaban chatbot satu per satu terhadap kunci jawaban, lalu isi kolom
-   benar dengan 1 jika sesuai kunci jawaban, atau 0 jika salah.
-3. Jalankan: python evaluasi/validasi.py
-   Script menghitung akurasi dari kolom benar, rata-rata token recall, dan
-   rata-rata cosine similarity TF-IDF antara kunci jawaban dan jawaban
-   chatbot. Korpus TF-IDF memakai 60 dokumen: 30 kunci jawaban ditambah
-   30 jawaban chatbot, dengan TF = jumlah kata / total kata di dokumen dan
-   IDF = log10(jumlah dokumen / dokumen yang mengandung kata itu).
-   Hasil per soal ditulis ke hasil-evaluasi-30.csv.
-4. Masukkan angka hasil script ke laporan, termasuk tabel hasil uji 30 soal.
+2. nilai jawaban chatbot satu per satu terhadap kunci jawaban, isi kolom
+   benar dengan 1 kalau sesuai kunci, atau 0 kalau salah.
+3. jalankan: python evaluasi/validasi.py
+   yang dihitung akurasi dari kolom benar, rata-rata token recall, dan
+   rata-rata cosine similarity tf-idf antara kunci jawaban dan jawaban
+   chatbot. korpus tf-idf memakai 100 dokumen, yaitu 50 kunci jawaban
+   ditambah 50 jawaban chatbot. tf = jumlah kata / total kata di dokumen,
+   idf = log10(jumlah dokumen / dokumen yang mengandung kata itu).
+   hasil per soal ditulis ke hasil-evaluasi-50.csv.
+4. masukkan angka hasil script ke laporan, termasuk tabel hasil uji 50 soal.
 
-Catatan: perhitungan manual dan sistem memakai data 30 soal yang sama.
-Nilai internal model seperti Q/K/V self-attention, logits softmax, loss, dan
-perplexity tidak dipakai karena tidak disediakan API Groq.
+catatan: perhitungan manual dan sistem memakai data 50 soal yang sama.
+nilai internal model seperti q/k/v self-attention, logits softmax, loss, dan
+perplexity tidak dipakai karena tidak disediakan api groq.
