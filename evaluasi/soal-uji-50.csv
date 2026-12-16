@@ -1,51 +1,301 @@
 no,pertanyaan,kunci_jawaban,jawaban_chatbot,benar
-1,"Sebuah barang harganya Rp750.000. Toko memberi diskon 20%, lalu diskon tambahan 10% dari harga setelah diskon pertama, kemudian dikenakan pajak 11%. Berapa total yang harus dibayar dan kenapa total diskonnya bukan 30%?","Rp599.400 karena 750.000 x 0,8 x 0,9 x 1,11, diskon kedua dihitung dari harga yang sudah turun jadi bukan ditambah langsung",,
-2,"Kotak A berisi 12 kelereng, kotak B dua kali kotak A, dan kotak C setengah dari kotak B dikurangi 5. Berapa total kelereng ketiga kotak dan kotak mana yang paling banyak?","total 55 kelereng, kotak B paling banyak dengan 24 kelereng",,
-3,"Kereta berangkat pukul 07.40, perjalanan memakan waktu 3 jam 25 menit, dan di tengah jalan berhenti 15 menit. Pukul berapa kereta sampai?",pukul 11.20,,
-4,"Nilai ujian seorang siswa adalah 70, 80, dan 90. Berapa nilai ujian keempat yang harus didapat supaya rata-rata keempatnya menjadi 82?",88,,
-5,Dua dadu dilempar bersamaan. Berapa peluang jumlah mata dadu yang muncul sama dengan 7?,6 dari 36 atau 1/6,,
-6,"Andi lebih tinggi dari Budi, Cici lebih pendek dari Budi, dan Dedi tingginya di antara Andi dan Budi. Siapa yang paling tinggi dan siapa yang paling pendek?",paling tinggi Andi dan paling pendek Cici,,
-7,"Sebuah pekerjaan selesai dalam 12 hari oleh 6 orang. Jika dikerjakan 9 orang dengan kecepatan kerja yang sama, berapa hari pekerjaan itu selesai?",8 hari,,
-8,"Harga suatu barang naik 20%, lalu bulan berikutnya turun 20% dari harga baru. Apakah harga akhirnya sama dengan harga awal? Jelaskan.","tidak sama, harga akhir 96% dari harga awal atau turun 4% karena penurunan dihitung dari harga yang lebih tinggi",,
-9,Umur ayah sekarang 4 kali umur anaknya. Sepuluh tahun lagi umur ayah 2 kali umur anaknya. Berapa umur ayah dan anak sekarang?,ayah 20 tahun dan anak 5 tahun,,
-10,"Tentukan bilangan berikutnya dari pola 2, 6, 12, 20, 30, dan jelaskan polanya.","42 karena selisihnya bertambah 4, 6, 8, 10, lalu 12",,
-11,"Kenapa langit terlihat biru pada siang hari, padahal cahaya matahari berwarna putih?","karena hamburan Rayleigh, molekul udara menghamburkan cahaya biru yang panjang gelombangnya pendek lebih kuat daripada warna lain",,
-12,Tuliskan persamaan reaksi fotosintesis dan sebutkan syarat terjadinya.,6CO2 + 6H2O menjadi C6H12O6 + 6O2 dengan bantuan cahaya matahari dan klorofil,,
-13,Apa perbedaan massa dan berat suatu benda?,"massa adalah jumlah materi satuannya kilogram dan tetap, berat adalah gaya gravitasi pada benda satuannya newton dan bisa berubah",,
-14,Kenapa air di pegunungan mendidih pada suhu di bawah 100 derajat Celsius?,karena tekanan udara di pegunungan lebih rendah sehingga titik didih air ikut turun,,
-15,Sebuah lampu dihubungkan ke tegangan 12 volt dan hambatannya 4 ohm. Berapa arus yang mengalir dan berapa daya lampu itu?,arus 3 ampere dan daya 36 watt,,
-16,Sebutkan tiga perbedaan DNA dan RNA.,"DNA gulanya deoksiribosa, RNA ribosa; DNA memakai timin, RNA memakai urasil; DNA umumnya untai ganda, RNA untai tunggal",,
-17,Jelaskan bagaimana gerhana matahari bisa terjadi.,bulan berada di antara matahari dan bumi sehingga bayangan bulan jatuh ke permukaan bumi,,
-18,"Mobil menempuh jarak 180 km dalam waktu 2,5 jam. Berapa kecepatan rata-ratanya dalam km per jam dan meter per detik?",72 km per jam atau 20 meter per detik,,
-19,"Apa arti nilai pH di bawah 7, sama dengan 7, dan di atas 7? Beri satu contoh masing-masing.","di bawah 7 asam contohnya cuka, 7 netral contohnya air murni, di atas 7 basa contohnya sabun",,
-20,Jelaskan cara kerja seleksi alam dalam teori evolusi dengan contoh sederhana.,"individu dengan sifat yang lebih cocok dengan lingkungan lebih mudah bertahan dan berkembang biak sehingga sifat itu diwariskan, contohnya ngengat berwarna gelap lebih selamat di daerah berpolusi",,
-21,"Di Python, jika data = [10, 20, 30, 40, 50], apa hasil dari data[1:4] dan kenapa angka 50 tidak ikut?","[20, 30, 40] karena indeks akhir pada slicing tidak ikut diambil",,
-22,Apa perbedaan operator == dan is di Python?,"== membandingkan nilai, is membandingkan apakah dua variabel menunjuk objek yang sama di memori",,
-23,Kenapa binary search lebih cepat daripada linear search dan apa syarat datanya?,"karena tiap langkah membuang setengah data sehingga kompleksitasnya O(log n), syaratnya data harus sudah terurut",,
-24,"Tuliskan query SQL untuk mengambil nama mahasiswa yang nilainya di atas 80, diurutkan dari nilai terbesar. Tabelnya bernama mahasiswa dengan kolom nama dan nilai.",SELECT nama FROM mahasiswa WHERE nilai > 80 ORDER BY nilai DESC,,
-25,Apa perbedaan HTTP dan HTTPS?,"HTTPS memakai enkripsi TLS sehingga data lebih aman dan umumnya memakai port 443, sedangkan HTTP tidak terenkripsi dan memakai port 80",,
-26,Apa perbedaan struktur data stack dan queue? Beri contoh pemakaiannya.,"stack memakai LIFO yang terakhir masuk keluar duluan contohnya tombol undo, queue memakai FIFO yang pertama masuk keluar duluan contohnya antrean cetak",,
-27,Jelaskan apa itu rekursi dan kenapa fungsi rekursif harus punya kondisi berhenti.,"rekursi adalah fungsi yang memanggil dirinya sendiri, kondisi berhenti diperlukan supaya pemanggilan tidak berjalan terus sampai error",,
-28,Apa perbedaan alamat IP dan alamat MAC?,"alamat IP adalah alamat logis perangkat di jaringan dan bisa berubah, alamat MAC adalah alamat fisik kartu jaringan yang melekat pada perangkat",,
-29,Apa perbedaan git merge dan git rebase?,"merge menggabungkan branch dengan commit gabungan dan menjaga riwayat apa adanya, rebase memindahkan commit ke atas branch tujuan sehingga riwayat terlihat lurus",,
-30,Apa perbedaan enkripsi simetris dan asimetris?,"simetris memakai satu kunci yang sama untuk mengenkripsi dan mendekripsi, asimetris memakai pasangan kunci publik dan kunci privat",,
-31,Kenapa Indonesia dibagi menjadi tiga zona waktu?,karena wilayah Indonesia membentang panjang dari barat ke timur sehingga waktu matahari di tiap daerah berbeda jauh,,
-32,Kenapa para pemuda membawa Soekarno dan Hatta ke Rengasdengklok sebelum proklamasi kemerdekaan?,untuk mendesak Soekarno dan Hatta segera memproklamasikan kemerdekaan tanpa pengaruh dan campur tangan Jepang,,
-33,Sungai apa yang terpanjang di dunia dan sungai apa yang debit airnya terbesar?,"terpanjang sungai Nil, debit air terbesar sungai Amazon",,
-34,"Gunung tertinggi di Indonesia apa namanya, berapa tingginya, dan di mana letaknya?",Puncak Jaya setinggi 4.884 meter di atas permukaan laut di Papua,,
-35,"Kapan dan di mana ASEAN didirikan, dan negara mana saja pendirinya?","8 Agustus 1967 di Bangkok, pendirinya Indonesia, Malaysia, Filipina, Singapura, dan Thailand",,
-36,Kenapa gurun Sahara sangat kering padahal letaknya tidak jauh dari laut?,"karena berada di sabuk tekanan udara tinggi subtropis, udara yang turun menjadi kering dan menghambat pembentukan awan hujan",,
-37,Apa isi Sumpah Palapa yang diucapkan Gajah Mada?,Gajah Mada bersumpah tidak akan menikmati palapa sebelum berhasil menyatukan Nusantara di bawah Majapahit,,
-38,Kenapa Indonesia sering mengalami gempa bumi dan punya banyak gunung berapi?,"karena Indonesia berada di pertemuan lempeng Eurasia, Indo-Australia, dan Pasifik di jalur cincin api",,
-39,"Kenapa ibu kota Australia adalah Canberra, bukan Sydney yang lebih besar?",Canberra dipilih sebagai jalan tengah karena Sydney dan Melbourne sama-sama ingin menjadi ibu kota,,
-40,Sebutkan enam bahasa resmi Perserikatan Bangsa-Bangsa.,"Inggris, Prancis, Spanyol, Rusia, Mandarin, dan Arab",,
-41,Apa perbedaan homonim dan homofon? Beri contohnya.,"homonim tulisan dan bunyinya sama tapi artinya beda contohnya bisa yang berarti mampu dan bisa yang berarti racun, homofon bunyinya sama tapi tulisan dan artinya beda contohnya sangsi dan sanksi",,
-42,Perbaiki kalimat ini supaya efektif: Para siswa-siswa sekalian dimohon untuk segera berkumpul di lapangan pada jam 7 pagi hari ini juga.,Para siswa dimohon segera berkumpul di lapangan pukul 07.00 hari ini,,
-43,"Dalam TF-IDF, kenapa kata yang muncul di hampir semua dokumen bobotnya kecil?","karena nilai IDF-nya kecil, kata yang ada di semua dokumen tidak membantu membedakan satu dokumen dari dokumen lain",,
-44,Apa itu overfitting pada machine learning dan bagaimana tanda-tandanya?,model terlalu menghafal data latih sehingga hasil di data latih bagus tapi hasil di data baru buruk,,
-45,Apa perbedaan supervised learning dan unsupervised learning?,"supervised learning memakai data berlabel untuk belajar memprediksi, unsupervised learning mencari pola dari data tanpa label",,
-46,Jelaskan apa itu tokenisasi dalam pemrosesan bahasa alami dan beri contohnya.,"tokenisasi adalah memecah teks menjadi satuan kecil bernama token, contohnya kalimat saya belajar AI dipecah menjadi saya, belajar, dan AI",,
-47,Apa itu embedding kata dan kenapa kata yang maknanya mirip letaknya berdekatan?,"embedding adalah representasi kata sebagai vektor angka, kata bermakna mirip dilatih muncul dalam konteks mirip sehingga vektornya berdekatan",,
-48,Apa perbedaan precision dan recall dalam evaluasi model klasifikasi?,"precision adalah dari semua yang diprediksi positif berapa yang benar, recall adalah dari semua yang sebenarnya positif berapa yang berhasil ditemukan",,
-49,Kenapa data latih yang bias bisa membuat hasil AI ikut bias?,"karena model belajar pola dari data latih, kalau datanya tidak seimbang atau mengandung prasangka maka prediksinya ikut tidak adil",,
-50,Apa itu halusinasi pada LLM dan bagaimana cara menguranginya?,"halusinasi adalah jawaban yang terdengar meyakinkan tapi faktanya salah, cara menguranginya antara lain memakai sumber data terpercaya seperti RAG dan memverifikasi jawaban",,
+1,"Sebuah barang harganya Rp750.000. Toko memberi diskon 20%, lalu diskon tambahan 10% dari harga setelah diskon pertama, kemudian dikenakan pajak 11%. Berapa total yang harus dibayar?
+A. Rp540.000
+B. Rp599.400
+C. Rp582.750
+D. Rp666.000
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. Rp599.400,,
+2,"Kotak A berisi 12 kelereng, kotak B dua kali kotak A, dan kotak C setengah dari kotak B dikurangi 5. Berapa total kelereng ketiga kotak?
+A. 48
+B. 55
+C. 60
+D. 52
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. 55,,
+3,"Kereta berangkat pukul 07.40, perjalanan memakan waktu 3 jam 25 menit, dan di tengah jalan berhenti 15 menit. Pukul berapa kereta sampai?
+A. 11.05
+B. 11.35
+C. 11.20
+D. 10.50
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",C. 11.20,,
+4,"Nilai ujian seorang siswa adalah 70, 80, dan 90. Berapa nilai ujian keempat yang harus didapat supaya rata-rata keempatnya menjadi 82?
+A. 88
+B. 86
+C. 90
+D. 84
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",A. 88,,
+5,"Dua dadu dilempar bersamaan. Berapa peluang jumlah mata dadu yang muncul sama dengan 7?
+A. 1/12
+B. 5/36
+C. 7/36
+D. 1/6
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. 1/6,,
+6,"Andi lebih tinggi dari Budi, Cici lebih pendek dari Budi, dan Dedi tingginya di antara Andi dan Budi. Siapa yang paling tinggi dan siapa yang paling pendek?
+A. Dedi dan Cici
+B. Andi dan Cici
+C. Andi dan Budi
+D. Dedi dan Budi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. Andi dan Cici,,
+7,"Sebuah pekerjaan selesai dalam 12 hari oleh 6 orang. Jika dikerjakan 9 orang dengan kecepatan kerja yang sama, berapa hari pekerjaan itu selesai?
+A. 18 hari
+B. 9 hari
+C. 8 hari
+D. 6 hari
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",C. 8 hari,,
+8,"Harga suatu barang naik 20%, lalu bulan berikutnya turun 20% dari harga baru. Harga akhirnya dibandingkan harga awal adalah?
+A. 96% dari harga awal
+B. sama dengan harga awal
+C. 104% dari harga awal
+D. 80% dari harga awal
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",A. 96% dari harga awal,,
+9,"Umur ayah sekarang 4 kali umur anaknya. Sepuluh tahun lagi umur ayah 2 kali umur anaknya. Berapa umur ayah dan anak sekarang?
+A. ayah 24 tahun, anak 6 tahun
+B. ayah 32 tahun, anak 8 tahun
+C. ayah 28 tahun, anak 7 tahun
+D. ayah 20 tahun, anak 5 tahun
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. ayah 20 tahun, anak 5 tahun",,
+10,"Bilangan berikutnya dari pola 2, 6, 12, 20, 30 adalah?
+A. 40
+B. 42
+C. 44
+D. 36
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. 42,,
+11,"Kenapa langit terlihat biru pada siang hari, padahal cahaya matahari berwarna putih?
+A. karena laut memantulkan warna biru ke langit
+B. karena ozon berwarna biru
+C. karena hamburan Rayleigh, cahaya biru dihamburkan molekul udara lebih kuat
+D. karena mata manusia hanya peka warna biru
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. karena hamburan Rayleigh, cahaya biru dihamburkan molekul udara lebih kuat",,
+12,"Persamaan reaksi fotosintesis yang benar adalah?
+A. C6H12O6 + 6O2 menjadi 6CO2 + 6H2O
+B. 6CO2 + 6H2O menjadi C6H12O6 + 6O2
+C. 6CO2 + 6O2 menjadi C6H12O6 + 6H2O
+D. CO2 + H2O menjadi O2 + H2
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. 6CO2 + 6H2O menjadi C6H12O6 + 6O2,,
+13,"Pernyataan yang benar tentang massa dan berat adalah?
+A. massa satuannya kilogram dan tetap, berat adalah gaya gravitasi satuannya newton
+B. massa dan berat sama-sama satuannya newton
+C. berat tidak dipengaruhi gravitasi
+D. massa berubah tergantung tempat
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. massa satuannya kilogram dan tetap, berat adalah gaya gravitasi satuannya newton",,
+14,"Kenapa air di pegunungan mendidih pada suhu di bawah 100 derajat Celsius?
+A. karena udara pegunungan lebih dingin
+B. karena air pegunungan lebih murni
+C. karena gravitasi lebih kecil
+D. karena tekanan udara lebih rendah sehingga titik didih turun
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. karena tekanan udara lebih rendah sehingga titik didih turun,,
+15,"Sebuah lampu dihubungkan ke tegangan 12 volt dan hambatannya 4 ohm. Berapa arus dan daya lampu itu?
+A. arus 0,33 ampere, daya 4 watt
+B. arus 3 ampere, daya 36 watt
+C. arus 48 ampere, daya 12 watt
+D. arus 3 ampere, daya 12 watt
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. arus 3 ampere, daya 36 watt",,
+16,"Perbedaan DNA dan RNA yang benar adalah?
+A. DNA memakai urasil, RNA memakai timin
+B. DNA gulanya ribosa, RNA deoksiribosa
+C. DNA memakai timin, RNA memakai urasil
+D. DNA untai tunggal, RNA untai ganda
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. DNA memakai timin, RNA memakai urasil",,
+17,"Gerhana matahari terjadi ketika?
+A. bumi berada di antara matahari dan bulan
+B. bulan berada di antara matahari dan bumi
+C. matahari berada di antara bumi dan bulan
+D. bulan masuk bayangan bumi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. bulan berada di antara matahari dan bumi,,
+18,"Mobil menempuh jarak 180 km dalam waktu 2,5 jam. Kecepatan rata-ratanya adalah?
+A. 72 km per jam atau 20 meter per detik
+B. 60 km per jam atau 15 meter per detik
+C. 90 km per jam atau 25 meter per detik
+D. 72 km per jam atau 72 meter per detik
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",A. 72 km per jam atau 20 meter per detik,,
+19,"Pernyataan tentang pH yang benar adalah?
+A. pH di bawah 7 bersifat basa
+B. pH 7 bersifat asam
+C. pH di atas 7 bersifat asam
+D. pH di bawah 7 asam, 7 netral, di atas 7 basa
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. pH di bawah 7 asam, 7 netral, di atas 7 basa",,
+20,"Cara kerja seleksi alam yang benar adalah?
+A. semua individu berubah bersamaan mengikuti lingkungan
+B. individu dengan sifat yang lebih cocok lebih mudah bertahan dan mewariskan sifatnya
+C. sifat yang didapat selama hidup selalu diwariskan
+D. lingkungan memilih individu secara acak
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. individu dengan sifat yang lebih cocok lebih mudah bertahan dan mewariskan sifatnya,,
+21,"Di Python, jika data = [10, 20, 30, 40, 50], hasil dari data[1:4] adalah?
+A. [10, 20, 30]
+B. [20, 30, 40, 50]
+C. [20, 30, 40]
+D. [30, 40, 50]
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. [20, 30, 40]",,
+22,"Perbedaan operator == dan is di Python adalah?
+A. == membandingkan nilai, is membandingkan apakah objeknya sama di memori
+B. == untuk angka, is untuk teks
+C. keduanya selalu menghasilkan hasil yang sama
+D. is membandingkan nilai, == membandingkan objek
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. == membandingkan nilai, is membandingkan apakah objeknya sama di memori",,
+23,"Binary search lebih cepat daripada linear search karena?
+A. datanya tidak perlu terurut
+B. kompleksitasnya O(n)
+C. memakai memori lebih banyak
+D. tiap langkah membuang setengah data, kompleksitasnya O(log n), dan data harus terurut
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. tiap langkah membuang setengah data, kompleksitasnya O(log n), dan data harus terurut",,
+24,"Query SQL untuk mengambil nama mahasiswa yang nilainya di atas 80, diurutkan dari nilai terbesar, adalah?
+A. SELECT nama FROM mahasiswa ORDER BY nilai DESC WHERE nilai > 80
+B. SELECT nama FROM mahasiswa WHERE nilai > 80 ORDER BY nilai DESC
+C. GET nama FROM mahasiswa WHERE nilai > 80
+D. SELECT * FROM mahasiswa WHERE nama > 80 ORDER BY nilai
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. SELECT nama FROM mahasiswa WHERE nilai > 80 ORDER BY nilai DESC,,
+25,"Perbedaan HTTPS dan HTTP yang benar adalah?
+A. HTTPS lebih lambat karena tidak terenkripsi
+B. HTTP memakai port 443
+C. HTTPS memakai enkripsi TLS dan umumnya port 443, HTTP tidak terenkripsi dan port 80
+D. keduanya sama aman
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. HTTPS memakai enkripsi TLS dan umumnya port 443, HTTP tidak terenkripsi dan port 80",,
+26,"Struktur data stack memakai prinsip?
+A. LIFO, yang terakhir masuk keluar duluan, contohnya tombol undo
+B. FIFO, yang pertama masuk keluar duluan
+C. acak sesuai kebutuhan
+D. yang terbesar keluar duluan
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. LIFO, yang terakhir masuk keluar duluan, contohnya tombol undo",,
+27,"Fungsi rekursif harus punya kondisi berhenti supaya?
+A. program berjalan lebih cepat
+B. memori tidak terpakai
+C. hasilnya selalu benar
+D. pemanggilan dirinya tidak berjalan terus sampai error
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. pemanggilan dirinya tidak berjalan terus sampai error,,
+28,"Perbedaan alamat IP dan alamat MAC adalah?
+A. IP melekat pada perangkat, MAC bisa berubah
+B. IP adalah alamat logis di jaringan dan bisa berubah, MAC adalah alamat fisik kartu jaringan
+C. keduanya sama persis
+D. MAC dipakai untuk membuka website
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. IP adalah alamat logis di jaringan dan bisa berubah, MAC adalah alamat fisik kartu jaringan",,
+29,"Perbedaan git merge dan git rebase adalah?
+A. merge menghapus riwayat, rebase menjaga riwayat
+B. keduanya menghasilkan commit yang sama persis
+C. merge menggabungkan branch dengan commit gabungan, rebase memindahkan commit sehingga riwayat terlihat lurus
+D. rebase hanya untuk branch main
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. merge menggabungkan branch dengan commit gabungan, rebase memindahkan commit sehingga riwayat terlihat lurus",,
+30,"Enkripsi asimetris memakai?
+A. pasangan kunci publik dan kunci privat
+B. satu kunci yang sama untuk enkripsi dan dekripsi
+C. tanpa kunci sama sekali
+D. kunci yang selalu berubah tiap detik
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",A. pasangan kunci publik dan kunci privat,,
+31,"Indonesia dibagi menjadi tiga zona waktu karena?
+A. jumlah penduduknya banyak
+B. terdiri dari banyak pulau
+C. dilewati garis khatulistiwa
+D. wilayahnya membentang panjang dari barat ke timur
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. wilayahnya membentang panjang dari barat ke timur,,
+32,"Para pemuda membawa Soekarno dan Hatta ke Rengasdengklok untuk?
+A. menyembunyikan mereka dari Belanda
+B. mendesak proklamasi kemerdekaan tanpa campur tangan Jepang
+C. menyiapkan teks proklamasi bersama Jepang
+D. menghindari serangan Sekutu
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. mendesak proklamasi kemerdekaan tanpa campur tangan Jepang,,
+33,"Sungai terpanjang di dunia dan sungai dengan debit air terbesar adalah?
+A. Amazon dan Nil
+B. Nil dan Mississippi
+C. Nil dan Amazon
+D. Yangtze dan Amazon
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",C. Nil dan Amazon,,
+34,"Gunung tertinggi di Indonesia adalah?
+A. Puncak Jaya, 4.884 mdpl, di Papua
+B. Gunung Kerinci, 3.805 mdpl, di Sumatra
+C. Gunung Rinjani, 3.726 mdpl, di Lombok
+D. Gunung Semeru, 3.676 mdpl, di Jawa
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Puncak Jaya, 4.884 mdpl, di Papua",,
+35,"ASEAN didirikan pada?
+A. 17 Agustus 1945 di Jakarta
+B. 1 Januari 1960 di Kuala Lumpur
+C. 8 Agustus 1970 di Manila
+D. 8 Agustus 1967 di Bangkok oleh Indonesia, Malaysia, Filipina, Singapura, dan Thailand
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. 8 Agustus 1967 di Bangkok oleh Indonesia, Malaysia, Filipina, Singapura, dan Thailand",,
+36,"Gurun Sahara sangat kering karena?
+A. jauh dari laut
+B. berada di sabuk tekanan udara tinggi subtropis, udara yang turun kering dan menghambat awan hujan
+C. tidak pernah dilewati angin
+D. tanahnya tidak bisa menyerap air
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. berada di sabuk tekanan udara tinggi subtropis, udara yang turun kering dan menghambat awan hujan",,
+37,"Isi Sumpah Palapa Gajah Mada adalah?
+A. tidak akan makan sebelum menang perang
+B. akan membangun ibu kota baru
+C. tidak akan menikmati palapa sebelum menyatukan Nusantara di bawah Majapahit
+D. akan mengusir semua pedagang asing
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",C. tidak akan menikmati palapa sebelum menyatukan Nusantara di bawah Majapahit,,
+38,"Indonesia sering gempa dan punya banyak gunung berapi karena?
+A. berada di pertemuan lempeng Eurasia, Indo-Australia, dan Pasifik di jalur cincin api
+B. berada di tengah samudra
+C. iklimnya tropis
+D. banyak sungai besar
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. berada di pertemuan lempeng Eurasia, Indo-Australia, dan Pasifik di jalur cincin api",,
+39,"Ibu kota Australia adalah Canberra, bukan Sydney, karena?
+A. Sydney terlalu dekat dengan laut
+B. Canberra kota terbesar di Australia
+C. Sydney menolak menjadi ibu kota
+D. Canberra dipilih sebagai jalan tengah antara Sydney dan Melbourne
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. Canberra dipilih sebagai jalan tengah antara Sydney dan Melbourne,,
+40,"Yang bukan bahasa resmi Perserikatan Bangsa-Bangsa adalah?
+A. Arab
+B. Jerman
+C. Mandarin
+D. Rusia
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. Jerman,,
+41,"Contoh homonim yang benar adalah?
+A. sangsi dan sanksi
+B. bank dan bang
+C. bisa yang berarti mampu dan bisa yang berarti racun
+D. apel dan apal
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",C. bisa yang berarti mampu dan bisa yang berarti racun,,
+42,"Kalimat yang paling efektif adalah?
+A. Para siswa dimohon segera berkumpul di lapangan pukul 07.00 hari ini
+B. Para siswa-siswa sekalian dimohon untuk segera berkumpul di lapangan pada jam 7 pagi hari ini juga
+C. Dimohon para siswa-siswa agar berkumpul-kumpul di lapangan
+D. Siswa sekalian para dimohon berkumpul lapangan jam 7 pagi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",A. Para siswa dimohon segera berkumpul di lapangan pukul 07.00 hari ini,,
+43,"Dalam TF-IDF, kata yang muncul di hampir semua dokumen bobotnya kecil karena?
+A. nilai TF-nya selalu nol
+B. kata itu terlalu panjang
+C. dokumennya terlalu banyak
+D. nilai IDF-nya kecil karena tidak membantu membedakan dokumen
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. nilai IDF-nya kecil karena tidak membantu membedakan dokumen,,
+44,"Overfitting pada machine learning adalah?
+A. model terlalu sederhana
+B. model menghafal data latih sehingga bagus di data latih tapi buruk di data baru
+C. data latih terlalu sedikit
+D. model tidak bisa dilatih sama sekali
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. model menghafal data latih sehingga bagus di data latih tapi buruk di data baru,,
+45,"Supervised learning berbeda dari unsupervised learning karena?
+A. supervised tidak butuh data
+B. unsupervised memakai label
+C. supervised memakai data berlabel, unsupervised mencari pola dari data tanpa label
+D. keduanya sama saja
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. supervised memakai data berlabel, unsupervised mencari pola dari data tanpa label",,
+46,"Tokenisasi dalam pemrosesan bahasa alami adalah?
+A. memecah teks menjadi satuan kecil bernama token
+B. mengubah teks menjadi gambar
+C. menerjemahkan teks ke bahasa lain
+D. menghapus semua kata dari teks
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",A. memecah teks menjadi satuan kecil bernama token,,
+47,"Embedding kata adalah?
+A. daftar kata dalam kamus
+B. aturan tata bahasa
+C. proses menghapus kata yang tidak penting
+D. representasi kata sebagai vektor angka, kata bermakna mirip vektornya berdekatan
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. representasi kata sebagai vektor angka, kata bermakna mirip vektornya berdekatan",,
+48,"Precision dalam evaluasi model klasifikasi adalah?
+A. dari semua yang sebenarnya positif, berapa yang ditemukan
+B. dari semua yang diprediksi positif, berapa yang benar
+C. persentase data yang dipakai untuk latih
+D. kecepatan model memberi prediksi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. dari semua yang diprediksi positif, berapa yang benar",,
+49,"Data latih yang bias membuat hasil AI ikut bias karena?
+A. AI selalu meniru manusia
+B. komputernya rusak
+C. model belajar pola dari data, kalau datanya tidak seimbang prediksinya ikut tidak adil
+D. data bias membuat model lebih cepat
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. model belajar pola dari data, kalau datanya tidak seimbang prediksinya ikut tidak adil",,
+50,"Halusinasi pada LLM dan cara menguranginya adalah?
+A. jawaban terdengar meyakinkan tapi faktanya salah, dikurangi dengan sumber terpercaya seperti RAG dan verifikasi jawaban
+B. model berhenti menjawab, dikurangi dengan menambah memori
+C. jawaban terlalu panjang, dikurangi dengan membatasi kata
+D. model menjawab bahasa asing, dikurangi dengan mengganti bahasa
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. jawaban terdengar meyakinkan tapi faktanya salah, dikurangi dengan sumber terpercaya seperti RAG dan verifikasi jawaban",,

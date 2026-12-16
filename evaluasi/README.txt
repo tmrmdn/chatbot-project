@@ -2,7 +2,7 @@ evaluasi chatbot (gpt-oss-120b via groq)
 
 isi folder:
 - laporan-evaluasi-chatbot.docx / .pdf : laporan evaluasi
-- soal-uji-50.csv : 50 soal uji, kunci jawaban, jawaban chatbot, nilai benar
+- soal-uji-50.csv : 50 soal uji pilihan ganda a b c d, kunci jawaban, jawaban chatbot, nilai benar
 - uji_otomatis.py : menanyakan 50 soal ke chatbot dan menyimpan jawabannya
 - validasi.py : menghitung akurasi dan kemiripan jawaban dari csv
 - hasil-evaluasi-50.csv : hasil hitungan per soal, dibuat setelah validasi.py dijalankan
@@ -12,8 +12,8 @@ cara pakai:
    soal yang sudah ada jawabannya dilewati. pakai --ulang untuk menanyakan
    ulang semua soal, csv lama dicadangkan dulu dan kolom benar dikosongkan
    untuk jawaban baru.
-2. nilai jawaban chatbot satu per satu terhadap kunci jawaban, isi kolom
-   benar dengan 1 kalau sesuai kunci, atau 0 kalau salah.
+2. nilai jawaban chatbot satu per satu, isi kolom benar dengan 1 kalau
+   huruf pilihannya sama dengan kunci jawaban, atau 0 kalau beda.
 3. jalankan: python evaluasi/validasi.py
    yang dihitung akurasi dari kolom benar, rata-rata token recall, dan
    rata-rata cosine similarity tf-idf antara kunci jawaban dan jawaban
