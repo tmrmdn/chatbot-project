@@ -43,7 +43,7 @@ def main():
         fieldnames = pembaca.fieldnames
         rows = list(pembaca)
 
-    kolom_wajib = {"no", "pertanyaan", "kunci_jawaban", "jawaban_chatbot", "benar"}
+    kolom_wajib = {"no", "pertanyaan", "jawaban_chatbot", "benar"}
     if not fieldnames or not kolom_wajib.issubset(fieldnames):
         raise SystemExit("kolom csv harus berisi: " + ", ".join(sorted(kolom_wajib)))
     if not rows:

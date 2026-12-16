@@ -1,4 +1,5 @@
 # hitung akurasi dan kemiripan jawaban dari soal-uji-50.csv
+# kunci jawaban dibaca dari kunci-jawaban-50.csv
 # kolom benar diisi manual dulu, 1 kalau sesuai kunci, 0 kalau salah
 # jalankan: python evaluasi/validasi.py
 
@@ -68,13 +69,22 @@ def main():
 
     with berkas_masuk.open(newline="", encoding="utf-8-sig") as f:
         pembaca = csv.DictReader(f)
-        kolom_wajib = {"no", "pertanyaan", "kunci_jawaban", "jawaban_chatbot", "benar"}
+        kolom_wajib = {"no", "pertanyaan", "jawaban_chatbot", "benar"}
         if not pembaca.fieldnames or not kolom_wajib.issubset(pembaca.fieldnames):
             raise SystemExit("kolom csv harus berisi: " + ", ".join(sorted(kolom_wajib)))
         baris = list(pembaca)
 
     if not baris:
         raise SystemExit("csv kosong")
+
+    # kunci jawaban ada di file terpisah, digabung berdasarkan nomor soal
+    berkas_kunci = folder / "kunci-jawaban-50.csv"
+    with berkas_kunci.open(newline="", encoding="utf-8-sig") as f:
+        kunci = {r["no"]: r["kunci_jawaban"] for r in csv.DictReader(f)}
+    for r in baris:
+        if r["no"] not in kunci:
+            raise SystemExit(f"kunci jawaban soal nomor {r['no']} tidak ada di {berkas_kunci.name}")
+        r["kunci_jawaban"] = kunci[r["no"]]
 
     # korpus tf-idf dari semua kunci jawaban dan jawaban chatbot
     korpus = []
