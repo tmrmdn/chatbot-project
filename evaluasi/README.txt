@@ -15,7 +15,10 @@ Cara pakai:
    benar dengan 1 jika sesuai kunci jawaban, atau 0 jika salah.
 3. Jalankan: python evaluasi/validasi.py
    Script menghitung akurasi dari kolom benar, rata-rata token recall, dan
-   rata-rata cosine similarity antara kunci jawaban dan jawaban chatbot.
+   rata-rata cosine similarity TF-IDF antara kunci jawaban dan jawaban
+   chatbot. Korpus TF-IDF memakai 60 dokumen: 30 kunci jawaban ditambah
+   30 jawaban chatbot, dengan TF = jumlah kata / total kata di dokumen dan
+   IDF = log10(jumlah dokumen / dokumen yang mengandung kata itu).
    Hasil per soal ditulis ke hasil-evaluasi-30.csv.
 4. Masukkan angka hasil script ke laporan, termasuk tabel hasil uji 30 soal.
 
