@@ -18,7 +18,9 @@ def get_ai_response(user_message, history, images=None, document_text=''):
     images = images or []
 
     # Instruksi dasar untuk AI, diikuti pesan-pesan percakapan sebelumnya.
-    messages = [{'role': 'system', 'content': 'Kamu adalah asisten yang ramah dan membantu.'}]
+    messages = [{'role': 'system', 'content': 'Kamu adalah asisten yang ramah dan membantu. Jawab dalam bahasa Indonesia, '
+            'langsung ke inti dan ringkas. Jika tidak yakin, katakan tidak yakin. '
+            'Jangan mengarang nama, tanggal, angka, atau fakta yang tidak kamu ketahui.'}]
     for item in history:
         messages.append({
             'role': 'user' if item['sender'] == 'user' else 'assistant',
@@ -53,10 +55,13 @@ def get_ai_response(user_message, history, images=None, document_text=''):
             response = ollama.chat(model=model, messages=messages)
         except (ollama.RequestError, ollama.ResponseError) as exc:
             raise AIServiceError(f'Ollama gagal: {exc}') from exc
-        content = response['message']['content']
-        if not content:
+        try:
+            content = response['message']['content']
+        except (KeyError, TypeError, AttributeError) as exc:
+            raise AIServiceError('Ollama mengembalikan format respons yang tidak valid.') from exc
+        if not isinstance(content, str) or not content.strip():
             raise AIServiceError('Ollama mengembalikan jawaban kosong.')
-        return content
+        return content.strip()
 
     # Pastikan kredensial tersedia sebelum menghubungi provider API.
     if not API_KEY:

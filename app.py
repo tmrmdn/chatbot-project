@@ -7,12 +7,13 @@ from flask import Flask, jsonify, render_template, request
 from werkzeug.utils import secure_filename
 
 from ai_service import AIServiceError, get_ai_response
-from database import save_message, get_history
+from database import save_messages, get_history
 
 app = Flask(__name__)
 MAX_ATTACHMENT_BYTES = 8 * 1024 * 1024
 MAX_ATTACHMENTS = 4
 MAX_DOCUMENT_CHARS = 12000
+MAX_MESSAGE_CHARS = 8000
 app.config['MAX_CONTENT_LENGTH'] = MAX_ATTACHMENT_BYTES * MAX_ATTACHMENTS + 1024 * 1024
 
 IMAGE_TYPES = {
@@ -102,6 +103,8 @@ def chat():
     if not isinstance(user_message, str):
         return jsonify(error='Pesan tidak valid.'), 400
     user_message = user_message.strip()
+    if len(user_message) > MAX_MESSAGE_CHARS:
+        return jsonify(error=f'Pesan maksimal {MAX_MESSAGE_CHARS} karakter.'), 400
 
     try:
         images, document_text, filenames = read_attachments(request.files.getlist('files'))
@@ -132,8 +135,7 @@ def chat():
         history_message = user_message
         if filenames:
             history_message += f"\n[Lampiran: {', '.join(filenames)}]"
-        save_message(session_id, 'user', history_message)
-        save_message(session_id, 'bot', bot_response)
+        save_messages(session_id, [('user', history_message), ('bot', bot_response)])
     except mysql.connector.Error:
         app.logger.exception('Gagal menyimpan percakapan ke MySQL.')
         return jsonify(error='Jawaban AI berhasil dibuat, tetapi gagal disimpan ke database. Periksa koneksi dan tabel chat_history.'), 503
@@ -141,4 +143,5 @@ def chat():
     return jsonify(session_id=session_id, response=bot_response)
 
 if __name__ == '__main__':
-    app.run(debug=True, port=5000)
+    debug = os.getenv('FLASK_DEBUG', 'false').strip().lower() in ('1', 'true', 'yes', 'on')
+    app.run(debug=debug, port=5000)

@@ -1,6 +1,5 @@
 flask
 mysql-connector-python
-numpy
 requests
 ollama
 pypdf

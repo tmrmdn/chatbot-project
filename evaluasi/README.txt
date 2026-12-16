@@ -1,17 +1,24 @@
 EVALUASI CHATBOT (GPT-OSS-120B via Groq)
 
 Isi paket:
-- laporan-evaluasi-chatbot.docx / .pdf : laporan 3 poin (perhitungan manual, akurasi dan validasi, implementasi model)
-- soal-uji-30.csv                      : 30 soal uji beserta kunci jawaban
-- validasi.py                          : script validasi perhitungan (Python bawaan)
+- laporan-evaluasi-chatbot.docx / .pdf : laporan evaluasi
+- soal-uji-30.csv                      : 30 soal uji, kunci jawaban, jawaban chatbot, nilai benar
+- uji_otomatis.py                      : menanyakan 30 soal ke chatbot dan menyimpan jawabannya
+- validasi.py                          : menghitung akurasi dan kemiripan jawaban dari CSV
 
 Cara pakai:
-1. Jalankan chatbot kelompok, lalu tanyakan 30 soal pada soal-uji-30.csv
-   satu per satu.
-2. Isi kolom jawaban_chatbot dengan jawaban chatbot, dan kolom benar dengan
-   1 jika jawaban sesuai kunci jawaban, atau 0 jika salah.
-3. Jalankan: python validasi.py
-   Script menghitung ulang self-attention, softmax, loss, dan perplexity
-   (perbandingan manual vs sistem), lalu menghitung akurasi dari kolom benar.
-4. Masukkan angka akurasi hasil script ke laporan pada bagian yang masih
-   bertanda [isi setelah pengujian], termasuk tabel hasil uji 30 soal.
+1. Jalankan: python evaluasi/uji_otomatis.py
+   Soal yang sudah ada jawabannya dilewati. Pakai --ulang untuk menanyakan
+   ulang semua soal; CSV lama dicadangkan dulu dan kolom benar dikosongkan
+   untuk jawaban baru.
+2. Nilai jawaban chatbot satu per satu terhadap kunci jawaban, lalu isi kolom
+   benar dengan 1 jika sesuai kunci jawaban, atau 0 jika salah.
+3. Jalankan: python evaluasi/validasi.py
+   Script menghitung akurasi dari kolom benar, rata-rata token recall, dan
+   rata-rata cosine similarity antara kunci jawaban dan jawaban chatbot.
+   Hasil per soal ditulis ke hasil-evaluasi-30.csv.
+4. Masukkan angka hasil script ke laporan, termasuk tabel hasil uji 30 soal.
+
+Catatan: perhitungan manual dan sistem memakai data 30 soal yang sama.
+Nilai internal model seperti Q/K/V self-attention, logits softmax, loss, dan
+perplexity tidak dipakai karena tidak disediakan API Groq.

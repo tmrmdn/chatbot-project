@@ -1,0 +1,31 @@
+no,pertanyaan,kunci_jawaban,benar,token_kunci,token_jawaban,token_cocok,token_recall,cosine_similarity
+1,Apa ibu kota Provinsi Jawa Barat?,Bandung,1,1,7,1,1.0000,0.3780
+2,Planet apa yang paling dekat dengan Matahari?,Merkurius,1,1,8,1,1.0000,0.3536
+3,Apa lambang kimia untuk air?,H2O,1,3,27,3,1.0000,0.4746
+4,Benua apa yang paling luas di dunia?,Asia,1,1,33,1,1.0000,0.1525
+5,Samudra apa yang paling luas di dunia?,Samudra Pasifik,1,2,51,2,1.0000,0.5189
+6,Gunung apa yang paling tinggi di dunia?,Gunung Everest,1,2,31,2,1.0000,0.4417
+7,Apa mata uang negara Jepang?,Yen,1,1,11,1,1.0000,0.2774
+8,Kapan Proklamasi Kemerdekaan Indonesia dibacakan?,17 Agustus 1945,1,3,50,3,1.0000,0.3666
+9,Apa bunyi sila ketiga Pancasila?,Persatuan Indonesia,1,2,6,2,1.0000,0.5774
+10,Berapa hasil 15% dari 200?,30,1,1,12,1,1.0000,0.4714
+11,Berapa hasil 7 x 8 + 6?,62,1,1,9,1,1.0000,0.3015
+12,Berapa akar kuadrat dari 144?,12,1,1,19,1,1.0000,0.3714
+13,Berapa hasil 3/4 + 1/2?,"1,25 (atau 5/4)",1,5,37,4,0.8000,0.5731
+14,Berapa keliling persegi yang sisinya 9 cm?,36 cm,1,2,34,2,1.0000,0.4472
+15,Berapa hasil 2 pangkat 5?,32,1,1,10,1,1.0000,0.5000
+16,"Berapa rata-rata dari bilangan 4, 6, 8, dan 10?",7,1,1,22,1,1.0000,0.3162
+17,Apa sinonim kata 'bahagia'?,Gembira (atau senang),1,3,40,2,0.6667,0.1601
+18,Apa antonim kata 'tinggi'?,Rendah,1,1,64,1,1.0000,0.4490
+19,Mana kata yang baku: 'apotik' atau 'apotek'?,Apotek,1,1,61,1,1.0000,0.2900
+20,Apa subjek pada kalimat 'Adik membaca buku di kamar'?,Adik,1,1,47,1,1.0000,0.4061
+21,Apa kepanjangan dari CPU?,Central Processing Unit,1,3,32,3,1.0000,0.3746
+22,Apa kepanjangan dari HTML?,HyperText Markup Language,1,3,19,3,1.0000,0.3974
+23,Apa fungsi utama RAM pada komputer?,Menyimpan data sementara yang sedang diproses,1,6,176,6,1.0000,0.3309
+24,Bahasa pemrograman apa yang berjalan di browser untuk membuat halaman web interaktif?,JavaScript,1,1,193,1,1.0000,0.3965
+25,Apa kepanjangan dari URL?,Uniform Resource Locator,1,3,57,3,1.0000,0.1925
+26,"Lanjutkan deret bilangan berikut: 2, 4, 8, 16, ...",32,1,1,34,1,1.0000,0.2828
+27,"Jika semua kucing adalah mamalia dan Mimi adalah kucing, apakah Mimi mamalia?","Ya, Mimi adalah mamalia",1,4,36,4,1.0000,0.6350
+28,Hari apa dua hari setelah hari Rabu?,Jumat,1,1,7,1,1.0000,0.3333
+29,Sebuah buku harganya Rp50.000 dan mendapat diskon 20%. Berapa harga setelah diskon?,Rp40.000,1,3,26,3,1.0000,0.6455
+30,"Jika sebuah kereta menempuh 120 km dalam 2 jam, berapa kecepatan rata-ratanya?",60 km/jam,1,3,36,3,1.0000,0.4444
