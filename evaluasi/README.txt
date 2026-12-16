@@ -1,30 +1,46 @@
 evaluasi chatbot (gpt-oss-120b via groq)
 
 isi folder:
-- laporan-evaluasi-chatbot.docx / .pdf : laporan evaluasi
-- soal-uji-50.csv : 50 soal uji pilihan ganda a b c d, jawaban chatbot, nilai benar
-- kunci-jawaban-50.csv : kunci jawaban 50 soal, dipisah dari csv soal
+- soal-uji-50.csv : 50 soal uji pilihan ganda a b c d, kunci jawaban, jawaban chatbot, nilai benar
 - uji_otomatis.py : menanyakan 50 soal ke chatbot dan menyimpan jawabannya
 - validasi.py : menghitung akurasi dan kemiripan jawaban dari csv
 - hasil-evaluasi-50.csv : hasil hitungan per soal, dibuat setelah validasi.py dijalankan
 
-cara pakai:
-1. jalankan: python evaluasi/uji_otomatis.py
-   soal yang sudah ada jawabannya dilewati. pakai --ulang untuk menanyakan
-   ulang semua soal, csv lama dicadangkan dulu dan kolom benar dikosongkan
-   untuk jawaban baru.
-2. nilai jawaban chatbot satu per satu pakai kunci-jawaban-50.csv,
-   isi kolom benar dengan 1 kalau huruf pilihannya sama dengan kunci,
-   atau 0 kalau beda.
-3. jalankan: python evaluasi/validasi.py
-   yang dihitung akurasi dari kolom benar, rata-rata token recall, dan
-   rata-rata cosine similarity tf-idf antara kunci jawaban dan jawaban
-   chatbot. korpus tf-idf memakai 100 dokumen, yaitu 50 kunci jawaban
-   ditambah 50 jawaban chatbot. tf = jumlah kata / total kata di dokumen,
-   idf = log10(jumlah dokumen / dokumen yang mengandung kata itu).
-   hasil per soal ditulis ke hasil-evaluasi-50.csv.
-4. masukkan angka hasil script ke laporan, termasuk tabel hasil uji 50 soal.
+cara menjalankan uji:
 
-catatan: perhitungan manual dan sistem memakai data 50 soal yang sama.
-nilai internal model seperti q/k/v self-attention, logits softmax, loss, dan
-perplexity tidak dipakai karena tidak disediakan api groq.
+1. masuk folder proyek, lalu pull versi terbaru:
+
+   git restore evaluasi\soal-uji-50.csv
+   git pull origin main
+
+2. atur api key di jendela powershell yang sama:
+
+   $env:GROQ_API_KEY = "isi_api_key_groq_kamu"
+
+3. jalankan ujinya:
+
+   python evaluasi\uji_otomatis.py
+
+   script akan menanyakan 50 soal pilihan ganda satu per satu ke chatbot,
+   jawabannya tersimpan ke soal-uji-50.csv tiap soal selesai. ada jeda
+   7 detik antar soal supaya tidak kena rate limit.
+
+   kalau di tengah jalan berhenti atau error, jalankan lagi perintah yang
+   sama. soal yang sudah ada jawabannya akan dilewati, lanjut dari yang
+   masih kosong.
+
+   kalau mau mengulang semua soal dari nol padahal sudah terjawab:
+
+   python evaluasi\uji_otomatis.py --ulang
+
+   --ulang menanyakan ulang semua 50 soal dan mengosongkan kolom benar,
+   jadi harus dinilai ulang. csv lamanya dicadangkan otomatis dulu.
+
+4. setelah uji selesai, nilai kolom benar. isi 1 kalau huruf jawaban
+   chatbot sama dengan kunci jawaban, isi 0 kalau beda.
+
+5. hitung hasilnya:
+
+- `soal-uji-50.csv`: 50 soal pilihan ganda, jawaban chatbot, dan nilai `benar`.
+- `kunci-jawaban-50.csv`: kunci jawaban 50 soal, dipisah dari CSV soal.
+Evaluasi chatbot memakai 50 soal pilihan ganda A, B, C, dan D. Jawaban chatbot dibandingkan dengan kunci jawaban di `kunci-jawaban-50.csv`.

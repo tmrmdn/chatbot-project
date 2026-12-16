@@ -1,8 +1,3 @@
-# tanyakan 50 soal uji ke chatbot, jawabannya disimpan ke csv
-# jalankan: python evaluasi/uji_otomatis.py
-# soal yang sudah ada jawabannya dilewati
-# pakai --ulang kalau mau tanya ulang semua soal
-
 import csv
 import os
 import shutil
@@ -18,11 +13,10 @@ sys.path.insert(0, str(folder_proyek))
 from ai_service import AIServiceError, get_ai_response
 
 soal_path = folder_evaluasi / "soal-uji-50.csv"
-jeda_detik = 7  # jeda antar soal biar tidak kena rate limit groq
+jeda_detik = 7 
 
 
 def simpan(rows, fieldnames):
-    # tulis ke file sementara dulu baru ganti file aslinya
     sementara = soal_path.with_suffix(".csv.tmp")
     with sementara.open("w", newline="", encoding="utf-8") as f:
         penulis = csv.DictWriter(f, fieldnames=fieldnames, quoting=csv.QUOTE_MINIMAL, escapechar="\\")
@@ -50,7 +44,6 @@ def main():
         raise SystemExit("csv kosong")
 
     if ulang:
-        # csv lama dicadangkan dulu sebelum jawabannya ditimpa
         stempel = datetime.now().strftime("%Y%m%d-%H%M%S")
         cadangan = soal_path.with_name(f"soal-uji-50.cadangan-{stempel}.csv")
         shutil.copy2(soal_path, cadangan)
@@ -62,7 +55,6 @@ def main():
         for percobaan in range(5):
             try:
                 jawaban = get_ai_response(r["pertanyaan"], [])
-                # buang karakter kontrol dari jawaban biar csv tidak error
                 r["jawaban_chatbot"] = "".join(c for c in jawaban if c in "\n\t" or ord(c) >= 32)
                 break
             except AIServiceError as e:
@@ -73,7 +65,6 @@ def main():
                 print(f"kena rate limit, tunggu {tunggu} detik lalu coba lagi")
                 time.sleep(tunggu)
         if ulang:
-            # jawaban baru harus dinilai manual lagi
             r["benar"] = ""
         print("jawaban:", r["jawaban_chatbot"][:120], "\n")
         simpan(rows, fieldnames)
