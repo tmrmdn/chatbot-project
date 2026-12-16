@@ -25,7 +25,7 @@ def simpan(rows, fieldnames):
     # tulis ke file sementara dulu baru ganti file aslinya
     sementara = soal_path.with_suffix(".csv.tmp")
     with sementara.open("w", newline="", encoding="utf-8") as f:
-        penulis = csv.DictWriter(f, fieldnames=fieldnames)
+        penulis = csv.DictWriter(f, fieldnames=fieldnames, quoting=csv.QUOTE_MINIMAL, escapechar="\\")
         penulis.writeheader()
         penulis.writerows(rows)
     os.replace(sementara, soal_path)
@@ -61,7 +61,9 @@ def main():
         print("soal", r["no"], ":", r["pertanyaan"])
         for percobaan in range(5):
             try:
-                r["jawaban_chatbot"] = get_ai_response(r["pertanyaan"], [])
+                jawaban = get_ai_response(r["pertanyaan"], [])
+                # buang karakter kontrol dari jawaban biar csv tidak error
+                r["jawaban_chatbot"] = "".join(c for c in jawaban if c in "\n\t" or ord(c) >= 32)
                 break
             except AIServiceError as e:
                 if "429" not in str(e) or percobaan == 4:
