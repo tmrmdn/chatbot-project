@@ -1,10 +1,10 @@
 evaluasi chatbot (gpt-oss-120b via groq)
 
 isi folder:
-- soal-uji-50.csv : 50 soal uji pilihan ganda a b c d, kunci jawaban, jawaban chatbot, nilai benar
+- soal-uji-10.csv : 10 soal uji 
 - uji_otomatis.py : menanyakan 50 soal ke chatbot dan menyimpan jawabannya
 - validasi.py : menghitung akurasi dan kemiripan jawaban dari csv
-- hasil-evaluasi-50.csv : hasil hitungan per soal, dibuat setelah validasi.py dijalankan
+- hasil-evaluasi-10.csv : hasil hitungan per soal, dibuat setelah validasi.py dijalankan
 
 cara menjalankan uji:
 

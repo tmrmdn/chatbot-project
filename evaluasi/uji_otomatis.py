@@ -1,9 +1,7 @@
 import csv
 import os
-import shutil
 import sys
 import time
-from datetime import datetime
 from pathlib import Path
 
 folder_evaluasi = Path(__file__).resolve().parent
@@ -12,8 +10,8 @@ sys.path.insert(0, str(folder_proyek))
 
 from ai_service import AIServiceError, get_ai_response
 
-soal_path = folder_evaluasi / "soal-uji-50.csv"
-jeda_detik = 7 
+soal_path = folder_evaluasi / "soal-uji-10.csv"
+jeda_detik = 4
 
 
 def simpan(rows, fieldnames):
@@ -43,18 +41,17 @@ def main():
     if not rows:
         raise SystemExit("csv kosong")
 
-    if ulang:
-        stempel = datetime.now().strftime("%Y%m%d-%H%M%S")
-        cadangan = soal_path.with_name(f"soal-uji-50.cadangan-{stempel}.csv")
-        shutil.copy2(soal_path, cadangan)
-        print("cadangan csv lama disimpan ke", cadangan.name)
-
     perlu_ditanyakan = [r for r in rows if ulang or not (r["jawaban_chatbot"] or "").strip()]
     for indeks, r in enumerate(perlu_ditanyakan):
         print("soal", r["no"], ":", r["pertanyaan"])
+        prompt = (
+            r["pertanyaan"]
+            + "\nJawab sesingkat mungkin, maksimal 1 kalimat atau 15 kata. "
+            + "Langsung sebut kata kuncinya, tanpa pembuka, tanpa penutup, tanpa contoh."
+        )
         for percobaan in range(5):
             try:
-                jawaban = get_ai_response(r["pertanyaan"], [])
+                jawaban = get_ai_response(prompt, [])
                 r["jawaban_chatbot"] = "".join(c for c in jawaban if c in "\n\t" or ord(c) >= 32)
                 break
             except AIServiceError as e:

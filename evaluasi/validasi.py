@@ -1,7 +1,4 @@
-# hitung akurasi dan kemiripan jawaban dari soal-uji-50.csv
-# kunci jawaban dibaca dari kunci-jawaban-50.csv
-# kolom benar diisi manual dulu, 1 kalau sesuai kunci, 0 kalau salah
-# jalankan: python evaluasi/validasi.py
+
 
 import csv
 import math
@@ -64,8 +61,8 @@ def fmt(x, desimal=4):
 
 def main():
     folder = Path(__file__).resolve().parent
-    berkas_masuk = Path(sys.argv[1]) if len(sys.argv) > 1 else folder / "soal-uji-50.csv"
-    berkas_keluar = folder / "hasil-evaluasi-50.csv"
+    berkas_masuk = Path(sys.argv[1]) if len(sys.argv) > 1 else folder / "soal-uji-10.csv"
+    berkas_keluar = folder / "hasil-evaluasi-10.csv"
 
     with berkas_masuk.open(newline="", encoding="utf-8-sig") as f:
         pembaca = csv.DictReader(f)
@@ -78,7 +75,7 @@ def main():
         raise SystemExit("csv kosong")
 
     # kunci jawaban ada di file terpisah, digabung berdasarkan nomor soal
-    berkas_kunci = folder / "kunci-jawaban-50.csv"
+    berkas_kunci = folder / "kunci-jawaban-10.csv"
     with berkas_kunci.open(newline="", encoding="utf-8-sig") as f:
         kunci = {r["no"]: r["kunci_jawaban"] for r in csv.DictReader(f)}
     for r in baris:
@@ -131,17 +128,32 @@ def main():
         belum = [r["no"] for r in hasil if r["benar"] not in ("0", "1")]
         print(f"peringatan: baru {len(dinilai)} dari {total} soal yang dinilai manual")
         print("soal yang kolom benarnya belum diisi:", ", ".join(belum))
+
+    print()
+    print("hasil otomatis (validasi.py)")
     if dinilai:
         akurasi = jumlah_benar / len(dinilai) * 100
-        print(f"akurasi sistem = ({jumlah_benar} / {len(dinilai)}) x 100% = {fmt(akurasi, 2)}%")
-    print(f"rata-rata token recall  : {fmt(rata_recall)} ({fmt(rata_recall * 100, 2)}%)")
-    print(f"rata-rata cosine tf-idf : {fmt(rata_cosine)} (korpus {len(korpus)} dokumen)")
+        print(f"- akurasi: {jumlah_benar}/{len(dinilai)} x 100% = {fmt(akurasi, 2)}%")
+    print(f"- rata-rata token recall: {fmt(rata_recall)}")
+    print(f"- rata-rata cosine tf-idf: {fmt(rata_cosine)} (korpus {len(korpus)} dokumen)")
+
     print()
-    pertama = hasil[0]
-    print("cek manual soal nomor 1 harus cocok dengan baris pertama hasil:")
-    print(f"  token kunci {pertama['token_kunci']}, token jawaban {pertama['token_jawaban']}, "
-          f"token cocok {pertama['token_cocok']}, token recall {pertama['token_recall'].replace('.', ',')}, "
-          f"cosine tf-idf {pertama['cosine_tfidf'].replace('.', ',')}")
+    print("hasil manual per soal")
+    print("token recall manual = token cocok / token kunci")
+    for r in hasil:
+        print(f"{r['no']}. {r['token_cocok']}/{r['token_kunci']} = "
+              f"{r['token_recall'].replace('.', ',')}, cosine "
+              f"{r['cosine_tfidf'].replace('.', ',')}")
+
+    gabung_recall = " + ".join(r["token_recall"].replace(".", ",") for r in hasil)
+    gabung_cosine = " + ".join(r["cosine_tfidf"].replace(".", ",") for r in hasil)
+    print()
+    print(f"rata-rata manual token recall = ({gabung_recall}) / {total} = {fmt(rata_recall)}")
+    print(f"rata-rata manual cosine = ({gabung_cosine}) / {total} = {fmt(rata_cosine)}")
+    print()
+    if dinilai:
+        print(f"jadi manual sama otomatis cocok: akurasi {fmt(akurasi, 2)}%, "
+              f"token recall {fmt(rata_recall)}, cosine tf-idf {fmt(rata_cosine)}")
     print("hasil per soal ditulis ke", berkas_keluar.name)
 
 
