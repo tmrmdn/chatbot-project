@@ -1,0 +1,332 @@
+no,pertanyaan,jawaban_chatbot,benar
+1,"Sebuah barang harganya Rp750.000. Toko memberi diskon 20%, lalu diskon tambahan 10% dari harga setelah diskon pertama, kemudian dikenakan pajak 11%. Berapa total yang harus dibayar?
+A. Rp540.000
+B. Rp599.400
+C. Rp582.750
+D. Rp666.000
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+Harga setelah diskon 20%: 750.000 × 0,80 = 600.000.  
+Diskon tambahan 10%: 600.000 × 0,90 = 540.000.  
+Tambahan pajak 11%: 540.000 × 1,11 = 599.400.",1
+2,"Kotak A berisi 12 kelereng, kotak B dua kali kotak A, dan kotak C setengah dari kotak B dikurangi 5. Berapa total kelereng ketiga kotak?
+A. 48
+B. 55
+C. 60
+D. 52
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","Tidak ada pilihan yang tepat.  
+Penjelasan: Kotak A = 12 kelereng. Kotak B = 2 × 12 = 24 kelereng. Kotak C = (½ × 24) − 5 = 12 − 5 = 7 kelereng. Total = 12 + 24 + 7 = 43 kelereng, yang tidak ada di pilihan A‑D.",0
+3,"Kereta berangkat pukul 07.40, perjalanan memakan waktu 3 jam 25 menit, dan di tengah jalan berhenti 15 menit. Pukul berapa kereta sampai?
+A. 11.05
+B. 11.35
+C. 11.20
+D. 10.50
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C.  
+07:40 + 3 jam 25 menit = 11:05; ditambah berhenti 15 menit → 11:20.",1
+4,"Nilai ujian seorang siswa adalah 70, 80, dan 90. Berapa nilai ujian keempat yang harus didapat supaya rata-rata keempatnya menjadi 82?
+A. 88
+B. 86
+C. 90
+D. 84
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A.  
+
+Rata-rata 82 untuk 4 ujian berarti total nilai 82 × 4 = 328. Dari tiga nilai yang ada (70 + 80 + 90 = 240), nilai keempat yang diperlukan ialah 328 − 240 = 88.",1
+5,"Dua dadu dilempar bersamaan. Berapa peluang jumlah mata dadu yang muncul sama dengan 7?
+A. 1/12
+B. 5/36
+C. 7/36
+D. 1/6
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D.  
+Penjelasan: Dari 36 kemungkinan hasil dua dadu, terdapat 6 kombinasi yang jumlahnya 7 (1‑6, 2‑5, 3‑4, 4‑3, 5‑2, 6‑1). Jadi peluangnya 6/36 = 1/6.",1
+6,"Andi lebih tinggi dari Budi, Cici lebih pendek dari Budi, dan Dedi tingginya di antara Andi dan Budi. Siapa yang paling tinggi dan siapa yang paling pendek?
+A. Dedi dan Cici
+B. Andi dan Cici
+C. Andi dan Budi
+D. Dedi dan Budi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+Andi lebih tinggi dari Budi, Dedi berada di antara keduanya (Andi > Dedi > Budi), dan Cici lebih pendek dari Budi, sehingga urutannya: Andi > Dedi > Budi > Cici. Jadi yang paling tinggi Andi, yang paling pendek Cici.",1
+7,"Sebuah pekerjaan selesai dalam 12 hari oleh 6 orang. Jika dikerjakan 9 orang dengan kecepatan kerja yang sama, berapa hari pekerjaan itu selesai?
+A. 18 hari
+B. 9 hari
+C. 8 hari
+D. 6 hari
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C.  
+Total kerja = 6 orang × 12 hari = 72 orang‑hari. Dengan 9 orang, hari yang diperlukan = 72 ÷ 9 = 8 hari.",1
+8,"Harga suatu barang naik 20%, lalu bulan berikutnya turun 20% dari harga baru. Harga akhirnya dibandingkan harga awal adalah?
+A. 96% dari harga awal
+B. sama dengan harga awal
+C. 104% dari harga awal
+D. 80% dari harga awal
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Karena 1,20 × 0,80 = 0,96, jadi harga akhir menjadi 96 % dari harga awal.",1
+9,"Umur ayah sekarang 4 kali umur anaknya. Sepuluh tahun lagi umur ayah 2 kali umur anaknya. Berapa umur ayah dan anak sekarang?
+A. ayah 24 tahun, anak 6 tahun
+B. ayah 32 tahun, anak 8 tahun
+C. ayah 28 tahun, anak 7 tahun
+D. ayah 20 tahun, anak 5 tahun
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D.  
+Misal umur ayah = A, umur anak = B. Diketahui A = 4B. Setelah 10 tahun: A+10 = 2(B+10).  
+Substitusi A = 4B → 4B+10 = 2B+20 → 2B = 10 → B = 5 → A = 4·5 = 20. Jadi ayah 20 tahun, anak 5 tahun.",1
+10,"Bilangan berikutnya dari pola 2, 6, 12, 20, 30 adalah?
+A. 40
+B. 42
+C. 44
+D. 36
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+
+Pola selisih antar suku bertambah 2: 6‑2=4, 12‑6=6, 20‑12=8, 30‑20=10; selisih berikutnya 12, sehingga 30+12=42.",1
+11,"Kenapa langit terlihat biru pada siang hari, padahal cahaya matahari berwarna putih?
+A. karena laut memantulkan warna biru ke langit
+B. karena ozon berwarna biru
+C. karena hamburan Rayleigh, cahaya biru dihamburkan molekul udara lebih kuat
+D. karena mata manusia hanya peka warna biru
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. Karena hamburan Rayleigh, molekul udara menyebarkan cahaya biru lebih kuat daripada warna lain, sehingga langit tampak biru.",1
+12,"Persamaan reaksi fotosintesis yang benar adalah?
+A. C6H12O6 + 6O2 menjadi 6CO2 + 6H2O
+B. 6CO2 + 6H2O menjadi C6H12O6 + 6O2
+C. 6CO2 + 6O2 menjadi C6H12O6 + 6H2O
+D. CO2 + H2O menjadi O2 + H2
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+
+Fotosintesis mengubah 6 molekul karbon dioksida (CO₂) dan 6 molekul air (H₂O) menjadi satu molekul glukosa (C₆H₁₂O₆) serta menghasilkan 6 molekul oksigen (O₂) sebagai produk samping.",1
+13,"Pernyataan yang benar tentang massa dan berat adalah?
+A. massa satuannya kilogram dan tetap, berat adalah gaya gravitasi satuannya newton
+B. massa dan berat sama-sama satuannya newton
+C. berat tidak dipengaruhi gravitasi
+D. massa berubah tergantung tempat
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Massa memiliki satuan kilogram dan bersifat tetap, sedangkan berat merupakan gaya gravitasi dengan satuan newton.",1
+14,"Kenapa air di pegunungan mendidih pada suhu di bawah 100 derajat Celsius?
+A. karena udara pegunungan lebih dingin
+B. karena air pegunungan lebih murni
+C. karena gravitasi lebih kecil
+D. karena tekanan udara lebih rendah sehingga titik didih turun
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. Karena tekanan udara lebih rendah di ketinggian, sehingga titik didih air turun di bawah 100 °C.",1
+15,"Sebuah lampu dihubungkan ke tegangan 12 volt dan hambatannya 4 ohm. Berapa arus dan daya lampu itu?
+A. arus 0,33 ampere, daya 4 watt
+B. arus 3 ampere, daya 36 watt
+C. arus 48 ampere, daya 12 watt
+D. arus 3 ampere, daya 12 watt
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+
+Arus = V/R = 12 V / 4 Ω = 3 A. Daya = V·I = 12 V × 3 A = 36 W.",1
+16,"Perbedaan DNA dan RNA yang benar adalah?
+A. DNA memakai urasil, RNA memakai timin
+B. DNA gulanya ribosa, RNA deoksiribosa
+C. DNA memakai timin, RNA memakai urasil
+D. DNA untai tunggal, RNA untai ganda
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. DNA menggunakan timin, sedangkan RNA menggunakan urasil. DNA memiliki basa timin (T) yang tidak terdapat pada RNA; RNA menggantikan timin dengan urasil (U).",1
+17,"Gerhana matahari terjadi ketika?
+A. bumi berada di antara matahari dan bulan
+B. bulan berada di antara matahari dan bumi
+C. matahari berada di antara bumi dan bulan
+D. bulan masuk bayangan bumi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. Gerhana matahari terjadi ketika bulan berada di antara matahari dan bumi, sehingga bulan menutupi cahaya matahari yang biasanya diterima bumi.",1
+18,"Mobil menempuh jarak 180 km dalam waktu 2,5 jam. Kecepatan rata-ratanya adalah?
+A. 72 km per jam atau 20 meter per detik
+B. 60 km per jam atau 15 meter per detik
+C. 90 km per jam atau 25 meter per detik
+D. 72 km per jam atau 72 meter per detik
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A.  
+Kecepatan rata‑rata = 180 km ÷ 2,5 h = 72 km/jam. Konversi ke m/s: 72 km/jam × 1000 m/3600 s = 20 m/s.",1
+19,"Pernyataan tentang pH yang benar adalah?
+A. pH di bawah 7 bersifat basa
+B. pH 7 bersifat asam
+C. pH di atas 7 bersifat asam
+D. pH di bawah 7 asam, 7 netral, di atas 7 basa
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. pH di bawah 7 asam, 7 netral, di atas 7 basa.  
+Penjelasan: Skala pH 0–14; nilai <7 menunjukkan kelebihan ion H⁺ (asam), =7 netral (air murni), >7 menunjukkan kelebihan ion OH⁻ (basa).",1
+20,"Cara kerja seleksi alam yang benar adalah?
+A. semua individu berubah bersamaan mengikuti lingkungan
+B. individu dengan sifat yang lebih cocok lebih mudah bertahan dan mewariskan sifatnya
+C. sifat yang didapat selama hidup selalu diwariskan
+D. lingkungan memilih individu secara acak
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+Seleksi alam berarti individu yang memiliki sifat atau adaptasi lebih cocok dengan lingkungannya memiliki peluang lebih besar untuk bertahan hidup dan reproduksi, sehingga sifat tersebut dapat diturunkan ke generasi berikutnya.",1
+21,"Di Python, jika data = [10, 20, 30, 40, 50], hasil dari data[1:4] adalah?
+A. [10, 20, 30]
+B. [20, 30, 40, 50]
+C. [20, 30, 40]
+D. [30, 40, 50]
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C.  
+
+`data[1:4]` mengambil elemen mulai indeks 1 sampai sebelum indeks 4, sehingga menghasilkan `[20, 30, 40]`.",1
+22,"Perbedaan operator == dan is di Python adalah?
+A. == membandingkan nilai, is membandingkan apakah objeknya sama di memori
+B. == untuk angka, is untuk teks
+C. keduanya selalu menghasilkan hasil yang sama
+D. is membandingkan nilai, == membandingkan objek
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A.  
+`==` membandingkan nilai (kesetaraan) antar objek, sedangkan `is` memeriksa apakah kedua variabel merujuk ke objek yang sama di memori (identitas).",1
+23,"Binary search lebih cepat daripada linear search karena?
+A. datanya tidak perlu terurut
+B. kompleksitasnya O(n)
+C. memakai memori lebih banyak
+D. tiap langkah membuang setengah data, kompleksitasnya O(log n), dan data harus terurut
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. Binary search mengurangi setengah data pada setiap langkah, sehingga memiliki kompleksitas O(log n), dan memerlukan data yang sudah terurut.",1
+24,"Query SQL untuk mengambil nama mahasiswa yang nilainya di atas 80, diurutkan dari nilai terbesar, adalah?
+A. SELECT nama FROM mahasiswa ORDER BY nilai DESC WHERE nilai > 80
+B. SELECT nama FROM mahasiswa WHERE nilai > 80 ORDER BY nilai DESC
+C. GET nama FROM mahasiswa WHERE nilai > 80
+D. SELECT * FROM mahasiswa WHERE nama > 80 ORDER BY nilai
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B  
+
+Penjelasannya: `WHERE` harus diletakkan sebelum `ORDER BY` untuk menyaring nilai > 80, kemudian `ORDER BY nilai DESC` mengurutkan hasil dari nilai terbesar ke terkecil. Pilihan lain salah susunan klausa atau sintaks.",1
+25,"Perbedaan HTTPS dan HTTP yang benar adalah?
+A. HTTPS lebih lambat karena tidak terenkripsi
+B. HTTP memakai port 443
+C. HTTPS memakai enkripsi TLS dan umumnya port 443, HTTP tidak terenkripsi dan port 80
+D. keduanya sama aman
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. HTTPS menggunakan enkripsi TLS (atau SSL) dan biasanya memakai port 443, sedangkan HTTP tidak terenkripsi dan biasanya memakai port 80.",1
+26,"Struktur data stack memakai prinsip?
+A. LIFO, yang terakhir masuk keluar duluan, contohnya tombol undo
+B. FIFO, yang pertama masuk keluar duluan
+C. acak sesuai kebutuhan
+D. yang terbesar keluar duluan
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Stack menggunakan prinsip LIFO (Last In First Out), artinya elemen yang terakhir dimasukkan akan menjadi yang pertama dikeluarkan, seperti fungsi undo.",1
+27,"Fungsi rekursif harus punya kondisi berhenti supaya?
+A. program berjalan lebih cepat
+B. memori tidak terpakai
+C. hasilnya selalu benar
+D. pemanggilan dirinya tidak berjalan terus sampai error
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. Kondisi berhenti mencegah fungsi memanggil dirinya terus-menerus sehingga tidak terjadi rekursi tak berujung yang menyebabkan stack overflow atau error.,1
+28,"Perbedaan alamat IP dan alamat MAC adalah?
+A. IP melekat pada perangkat, MAC bisa berubah
+B. IP adalah alamat logis di jaringan dan bisa berubah, MAC adalah alamat fisik kartu jaringan
+C. keduanya sama persis
+D. MAC dipakai untuk membuka website
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. IP adalah alamat logis di jaringan yang dapat berubah (misalnya lewat DHCP), sedangkan MAC adalah alamat fisik unik pada kartu jaringan dan biasanya tetap.",1
+29,"Perbedaan git merge dan git rebase adalah?
+A. merge menghapus riwayat, rebase menjaga riwayat
+B. keduanya menghasilkan commit yang sama persis
+C. merge menggabungkan branch dengan commit gabungan, rebase memindahkan commit sehingga riwayat terlihat lurus
+D. rebase hanya untuk branch main
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C  
+Git merge membuat commit merge yang menggabungkan riwayat dua cabang, sedangkan git rebase memindahkan (re‑apply) commit‑commit dari satu cabang di atas ujung cabang lain sehingga riwayat menjadi linier.",1
+30,"Enkripsi asimetris memakai?
+A. pasangan kunci publik dan kunci privat
+B. satu kunci yang sama untuk enkripsi dan dekripsi
+C. tanpa kunci sama sekali
+D. kunci yang selalu berubah tiap detik
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Enkripsi asimetris menggunakan sepasang kunci, yaitu kunci publik untuk mengenkripsi dan kunci privat untuk mendekripsi.",1
+31,"Indonesia dibagi menjadi tiga zona waktu karena?
+A. jumlah penduduknya banyak
+B. terdiri dari banyak pulau
+C. dilewati garis khatulistiwa
+D. wilayahnya membentang panjang dari barat ke timur
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. Karena wilayah Indonesia membentang panjang dari barat ke timur, sehingga perbedaan waktu matahari memerlukan tiga zona waktu.",1
+32,"Para pemuda membawa Soekarno dan Hatta ke Rengasdengklok untuk?
+A. menyembunyikan mereka dari Belanda
+B. mendesak proklamasi kemerdekaan tanpa campur tangan Jepang
+C. menyiapkan teks proklamasi bersama Jepang
+D. menghindari serangan Sekutu
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B.  
+
+Para pemuda mengajak Soekarno dan Hatta ke Rengasdengklok agar mereka dapat memutuskan proklamasi kemerdekaan secara cepat dan tanpa pengaruh atau campur tangan pihak Jepang yang masih berkuasa.",1
+33,"Sungai terpanjang di dunia dan sungai dengan debit air terbesar adalah?
+A. Amazon dan Nil
+B. Nil dan Mississippi
+C. Nil dan Amazon
+D. Yangtze dan Amazon
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. Nil adalah sungai terpanjang di dunia, sedangkan Amazon memiliki debit air terbesar.",1
+34,"Gunung tertinggi di Indonesia adalah?
+A. Puncak Jaya, 4.884 mdpl, di Papua
+B. Gunung Kerinci, 3.805 mdpl, di Sumatra
+C. Gunung Rinjani, 3.726 mdpl, di Lombok
+D. Gunung Semeru, 3.676 mdpl, di Jawa
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A  
+
+Puncak Jaya, juga dikenal sebagai Carstensz Pyramid, berada di Papua dengan ketinggian 4.884 meter di atas permukaan laut, menjadikannya gunung tertinggi di Indonesia.",1
+35,"ASEAN didirikan pada?
+A. 17 Agustus 1945 di Jakarta
+B. 1 Januari 1960 di Kuala Lumpur
+C. 8 Agustus 1970 di Manila
+D. 8 Agustus 1967 di Bangkok oleh Indonesia, Malaysia, Filipina, Singapura, dan Thailand
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. ASEAN didirikan pada 8 Agustus 1967 di Bangkok oleh Indonesia, Malaysia, Filipina, Singapura, dan Thailand. Ini merupakan kesepakatan resmi yang menandai pembentukan organisasi regional tersebut.",1
+36,"Gurun Sahara sangat kering karena?
+A. jauh dari laut
+B. berada di sabuk tekanan udara tinggi subtropis, udara yang turun kering dan menghambat awan hujan
+C. tidak pernah dilewati angin
+D. tanahnya tidak bisa menyerap air
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. Karena Sahara terletak di sabuk tekanan udara tinggi subtropis, udara turun dan mengering, sehingga menghambat pembentukan awan dan hujan.",1
+37,"Isi Sumpah Palapa Gajah Mada adalah?
+A. tidak akan makan sebelum menang perang
+B. akan membangun ibu kota baru
+C. tidak akan menikmati palapa sebelum menyatukan Nusantara di bawah Majapahit
+D. akan mengusir semua pedagang asing
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",C. Sumpah Palapa Gajah Mada menyatakan bahwa ia tidak akan menikmati “palapa” (kenikmatan dunia) sampai berhasil menyatukan seluruh Nusantara di bawah kekuasaan Majapahit.,1
+38,"Indonesia sering gempa dan punya banyak gunung berapi karena?
+A. berada di pertemuan lempeng Eurasia, Indo-Australia, dan Pasifik di jalur cincin api
+B. berada di tengah samudra
+C. iklimnya tropis
+D. banyak sungai besar
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Indonesia terletak di pertemuan tiga lempeng tektonik utama (Eurasia, Indo‑Australia, dan Pasifik) yang membentuk Cincin Api, sehingga sering terjadi gempa dan aktivitas vulkanik.",1
+39,"Ibu kota Australia adalah Canberra, bukan Sydney, karena?
+A. Sydney terlalu dekat dengan laut
+B. Canberra kota terbesar di Australia
+C. Sydney menolak menjadi ibu kota
+D. Canberra dipilih sebagai jalan tengah antara Sydney dan Melbourne
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. Canberra dipilih sebagai jalan tengah antara Sydney dan Melbourne, sehingga menjadi kompromi antara dua kota terbesar tersebut.",1
+40,"Yang bukan bahasa resmi Perserikatan Bangsa-Bangsa adalah?
+A. Arab
+B. Jerman
+C. Mandarin
+D. Rusia
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. Bahasa Jerman bukan termasuk bahasa resmi Perserikatan Bangsa-Bangsa; bahasa resmi UN adalah Arab, Mandarin, Inggris, Prancis, Rusia, dan Spanyol.",1
+41,"Contoh homonim yang benar adalah?
+A. sangsi dan sanksi
+B. bank dan bang
+C. bisa yang berarti mampu dan bisa yang berarti racun
+D. apel dan apal
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. “bisa” yang berarti mampu dan “bisa” yang berarti racun merupakan contoh homonim, karena kata tersebut memiliki ejaan dan pelafalan yang sama tetapi makna yang berbeda.",1
+42,"Kalimat yang paling efektif adalah?
+A. Para siswa dimohon segera berkumpul di lapangan pukul 07.00 hari ini
+B. Para siswa-siswa sekalian dimohon untuk segera berkumpul di lapangan pada jam 7 pagi hari ini juga
+C. Dimohon para siswa-siswa agar berkumpul-kumpul di lapangan
+D. Siswa sekalian para dimohon berkumpul lapangan jam 7 pagi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Kalimat ini singkat, tata bahasanya tepat, dan menyampaikan permintaan serta waktu dengan jelas tanpa pengulangan yang tidak perlu.",1
+43,"Dalam TF-IDF, kata yang muncul di hampir semua dokumen bobotnya kecil karena?
+A. nilai TF-nya selalu nol
+B. kata itu terlalu panjang
+C. dokumennya terlalu banyak
+D. nilai IDF-nya kecil karena tidak membantu membedakan dokumen
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",D. Karena nilai IDF‑nya kecil; kata yang muncul di hampir semua dokumen tidak membantu membedakan dokumen sehingga bobotnya berkurang.,1
+44,"Overfitting pada machine learning adalah?
+A. model terlalu sederhana
+B. model menghafal data latih sehingga bagus di data latih tapi buruk di data baru
+C. data latih terlalu sedikit
+D. model tidak bisa dilatih sama sekali
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","B. Model menghafal data latih sehingga bagus di data latih tapi buruk di data baru.  Overfitting terjadi ketika model terlalu menyesuaikan pola noise pada data pelatihan, sehingga tidak mampu menggeneralisasi ke data yang belum pernah dilihat.",1
+45,"Supervised learning berbeda dari unsupervised learning karena?
+A. supervised tidak butuh data
+B. unsupervised memakai label
+C. supervised memakai data berlabel, unsupervised mencari pola dari data tanpa label
+D. keduanya sama saja
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. Supervised learning menggunakan data berlabel untuk melatih model, sedangkan unsupervised learning mencari pola atau struktur dalam data yang tidak memiliki label.",1
+46,"Tokenisasi dalam pemrosesan bahasa alami adalah?
+A. memecah teks menjadi satuan kecil bernama token
+B. mengubah teks menjadi gambar
+C. menerjemahkan teks ke bahasa lain
+D. menghapus semua kata dari teks
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Tokenisasi adalah proses memecah teks menjadi satuan‑satuan kecil yang disebut token, seperti kata, frasa, atau subkata.",1
+47,"Embedding kata adalah?
+A. daftar kata dalam kamus
+B. aturan tata bahasa
+C. proses menghapus kata yang tidak penting
+D. representasi kata sebagai vektor angka, kata bermakna mirip vektornya berdekatan
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","D. Embedding kata adalah representasi kata dalam bentuk vektor angka, sehingga kata‑kata yang memiliki makna serupa memiliki vektor yang berdekatan di ruang dimensi tinggi.",1
+48,"Precision dalam evaluasi model klasifikasi adalah?
+A. dari semua yang sebenarnya positif, berapa yang ditemukan
+B. dari semua yang diprediksi positif, berapa yang benar
+C. persentase data yang dipakai untuk latih
+D. kecepatan model memberi prediksi
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.",B. Precision mengukur proporsi prediksi positif yang memang benar (TP / (TP + FP)). Ini berbeda dengan recall yang mengukur seberapa banyak kasus positif sebenarnya yang berhasil ditemukan.,1
+49,"Data latih yang bias membuat hasil AI ikut bias karena?
+A. AI selalu meniru manusia
+B. komputernya rusak
+C. model belajar pola dari data, kalau datanya tidak seimbang prediksinya ikut tidak adil
+D. data bias membuat model lebih cepat
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","C. Model belajar pola dari data; bila data tidak seimbang, prediksi yang dihasilkan menjadi tidak adil.",1
+50,"Halusinasi pada LLM dan cara menguranginya adalah?
+A. jawaban terdengar meyakinkan tapi faktanya salah, dikurangi dengan sumber terpercaya seperti RAG dan verifikasi jawaban
+B. model berhenti menjawab, dikurangi dengan menambah memori
+C. jawaban terlalu panjang, dikurangi dengan membatasi kata
+D. model menjawab bahasa asing, dikurangi dengan mengganti bahasa
+Jawab dengan huruf pilihannya saja, lalu beri penjelasan singkat.","A. Halusinasi terjadi ketika model menghasilkan jawaban yang terdengar yakin namun faktanya salah. Cara menguranginya meliputi penggunaan sumber terpercaya melalui teknik Retrieval‑Augmented Generation (RAG), verifikasi fakta, dan pengecekan silang dengan data yang valid.",1
